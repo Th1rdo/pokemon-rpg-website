@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="mb-4 text-2xl font-semibold">Your Team</h1>
+
+<form method="post" action="/team/add" class="mb-6 flex gap-2">
+  <input name="poke" id="poke" class="input" placeholder="Charmander or 4" />
+  <button class="btn">Add</button>
+</form>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+  {% for m in team %}
+  <div class="card">
+    <div class="flex items-center justify-between">
+      <h3 class="font-bold text-lg">{{ m.name }}</h3>
+      <span class="text-sm opacity-70">{{ m.types|join(", ") }}</span>
+    </div>
+    {% if m.sprite_url %}
+      <img src="{{ m.sprite_url }}" alt="{{ m.name }}" class="mx-auto h-40 object-contain my-2">
+    {% endif %}
+
+    <table class="w-full text-sm">
+      <tbody>
+        <tr><td>HP</td><td class="text-right">{{ m.hp }}</td></tr>
+        <tr><td>Atk</td><td class="text-right">{{ m.attack }}</td></tr>
+        <tr><td>Def</td><td class="text-right">{{ m.defense }}</td></tr>
+        <tr><td>SpA</td><td class="text-right">{{ m.sp_atk }}</td></tr>
+        <tr><td>SpD</td><td class="text-right">{{ m.sp_def }}</td></tr>
+        <tr><td>Spe</td><td class="text-right">{{ m.speed }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+  {% endfor %}
+</div>
+
+<script>
+  // Optional: super-light autocomplete using /pokemon/search
+  const input = document.getElementById('poke');
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(async () => {
+      const q = input.value.trim();
+      if (!q) return;
+      const res = await fetch(`/pokemon/search?q=${encodeURIComponent(q)}`);
+      const {results} = await res.json();
+      input.setAttribute('list','poke-list');
+      let datalist = document.getElementById('poke-list');
+      if (!datalist) {
+        datalist = document.createElement('datalist');
+        datalist.id = 'poke-list';
+        document.body.appendChild(datalist);
+      }
+      datalist.innerHTML = results.map(r => `<option value="${r.name}">${r.id}</option>`).join('');
+      input.setAttribute('list','poke-list');
+    }, 200);
+  });
+</script>
+{% endblock %}

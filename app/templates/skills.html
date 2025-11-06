@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="text-xl font-semibold mb-4">Skill Tree</h1>
+<div class="bg-gray-800 rounded p-2">
+  {{ tree_html | safe }}
+</div>
+{% endblock %}

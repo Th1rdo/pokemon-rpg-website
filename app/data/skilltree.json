@@ -1,0 +1,242 @@
+{
+  "root": {
+    "id": "start",
+    "label": "Start"
+  },
+  "paths": [
+    {
+      "name": "Breeder",
+      "color": "#FFC857",
+      "nodes": [
+        {
+          "id": "bre_l1_a",
+          "label": "Incubação Acelerada",
+          "level": 1,
+          "desc": "Choca ovos 50% mais rápido."
+        },
+        {
+          "id": "bre_l1_b",
+          "label": "Herança Seletiva",
+          "level": 1,
+          "desc": "2 Egg Moves + escolhe Nature."
+        },
+        {
+          "id": "bre_l3",
+          "label": "Sistema Imunitário",
+          "level": 3,
+          "desc": "10% para ignorar status (inclui Toxic)."
+        },
+        {
+          "id": "bre_l6",
+          "label": "Pares Improváveis",
+          "level": 6,
+          "desc": "Breeding sem grupo compatível."
+        },
+        {
+          "id": "bre_l10",
+          "label": "Amigos de Infância",
+          "level": 10,
+          "desc": "+10% no teu Combat Style nos Pokémon breedados."
+        }
+      ]
+    },
+    {
+      "name": "Especialista de Golpes",
+      "color": "#DB3A34",
+      "nodes": [
+        {
+          "id": "mt_l1_a",
+          "label": "Lembranças de Infância",
+          "level": 1,
+          "desc": "Reaprende moves antigos (só teus)."
+        },
+        {
+          "id": "mt_l1_b",
+          "label": "Enciclopédia Ambulante",
+          "level": 1,
+          "desc": "Cada 10 níveis: 1 TM | -50% preço."
+        },
+        {
+          "id": "mt_l3_a",
+          "label": "Reserva Infinita",
+          "level": 3,
+          "desc": "Após batalhas (trainer), PP volta ao máximo."
+        },
+        {
+          "id": "mt_l3_b",
+          "label": "Mestre de Negócios",
+          "level": 3,
+          "desc": "Funciona com players e NPCs."
+        },
+        {
+          "id": "mt_l6",
+          "label": "Domínio Universal",
+          "level": 6,
+          "desc": "Ensina 1 move qualquer (sem signature)."
+        },
+        {
+          "id": "mt_l10",
+          "label": "Mutação Natural",
+          "level": 10,
+          "desc": "Muda Nature 2× por sessão."
+        }
+      ]
+    },
+    {
+      "name": "Colecionador",
+      "color": "#177E89",
+      "nodes": [
+        {
+          "id": "col_l1_a",
+          "label": "Tipo Favorito",
+          "level": 1,
+          "desc": "Escolhe 1 tipo."
+        },
+        {
+          "id": "col_l1_b",
+          "label": "Afinidade Natural",
+          "level": 1,
+          "desc": "STAB +3 se for teu tipo."
+        },
+        {
+          "id": "col_l1_c",
+          "label": "Afinidade de Captura",
+          "level": 1,
+          "desc": "+15% captura do teu tipo."
+        },
+        {
+          "id": "col_l3_a",
+          "label": "Aprendizado Acelerado",
+          "level": 3,
+          "desc": "+40% XP (teu tipo)."
+        },
+        {
+          "id": "col_l3_b",
+          "label": "Senso Favorito",
+          "level": 3,
+          "desc": "Detecta raridade do teu tipo na rota."
+        },
+        {
+          "id": "col_l6",
+          "label": "Segundo Tipo Favorito",
+          "level": 6,
+          "desc": "Escolhe outro tipo."
+        },
+        {
+          "id": "col_l10",
+          "label": "Nicho de Conhecimento",
+          "level": 10,
+          "desc": "Ensina 1 move de dano do mesmo tipo do Pokémon (se for teu tipo)."
+        }
+      ]
+    },
+    {
+      "name": "Psíquica",
+      "color": "#B05CC3",
+      "nodes": [
+        {
+          "id": "psy_l1_a",
+          "label": "Conexão Passada",
+          "level": 1,
+          "desc": "Visões das últimas 12h."
+        },
+        {
+          "id": "psy_l1_b",
+          "label": "Visões do Além",
+          "level": 1,
+          "desc": "2 rerolls/dia (8h ou 2h meditação)."
+        },
+        {
+          "id": "psy_l3",
+          "label": "Percepção Psíquica",
+          "level": 3,
+          "desc": "+5% efeitos secundários (sem crítico/flinch)."
+        },
+        {
+          "id": "psy_l6",
+          "label": "Premonição",
+          "level": 6,
+          "desc": "1×/batalha: -20% precisão no golpe visto."
+        },
+        {
+          "id": "psy_l10",
+          "label": "Fortaleza Mental",
+          "level": 10,
+          "desc": "1×/batalha: anula 1 status/debuff."
+        }
+      ]
+    },
+    {
+      "name": "Ranger",
+      "color": "#118AB2",
+      "nodes": [
+        {
+          "id": "ran_l1_a",
+          "label": "Encanto Radiante",
+          "level": 1,
+          "desc": "Escolhe 10 números de 1–100 (sorte)."
+        },
+        {
+          "id": "ran_l1_b",
+          "label": "Fuga Certeira",
+          "level": 1,
+          "desc": "Fuga garantida."
+        },
+        {
+          "id": "ran_l3",
+          "label": "Mira Precisa",
+          "level": 3,
+          "desc": "+5% Accuracy."
+        },
+        {
+          "id": "ran_l6",
+          "label": "PokeRadar",
+          "level": 6,
+          "desc": "Rastreia Pokémon já encontrados."
+        },
+        {
+          "id": "ran_l10",
+          "label": "Amigo da Natureza",
+          "level": 10,
+          "desc": "Amizade temporária (até cair/1 dia)."
+        }
+      ]
+    },
+    {
+      "name": "Pesquisador",
+      "color": "#06D6A0",
+      "nodes": [
+        {
+          "id": "res_l1_a",
+          "label": "Fusão de Itens",
+          "level": 1,
+          "desc": "Funde 2 itens compatíveis (consumível)."
+        },
+        {
+          "id": "res_l1_b",
+          "label": "Prodígio",
+          "level": 1,
+          "desc": "Moves 2 níveis antes."
+        },
+        {
+          "id": "res_l3",
+          "label": "PC Portátil",
+          "level": 3,
+          "desc": "Acessa o PC em qualquer lugar."
+        },
+        {
+          "id": "res_l6",
+          "label": "Anticipation",
+          "level": 6,
+          "desc": "Avisa SE/Self-Destruct/Explosion ao entrar."
+        },
+        {
+          "id": "res_l10",
+          "label": "Troca de Talento",
+          "level": 10,
+          "desc": "Switch p/ Ability oculta (ou outra normal)."
+        }
+      ]
+    }
+  ]
+}
